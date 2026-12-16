@@ -45,5 +45,5 @@ Animation previews need an Apple Silicon Mac (M1 or later). On an Intel Mac ever
 scythe ships two open-source programs for its animation previews, under GPL-3.0-or-later:
 [r-engine](https://github.com/Anime-Vanguards/r-engine) and [r-object](https://github.com/Anime-Vanguards/r-object).
 Their licences and a `SOURCE.md` naming the exact source of each build are in the `tools` folder next to scythe
-(on a Mac, inside `scythe.app`: right-click it, **Show Package Contents**, `Contents/MacOS/tools`).
+(on a Mac, inside `scythe.app`: right-click it, **Show Package Contents**, `Contents/Resources/licenses`).
 scythe's fonts are Geist Pixel and Geist Mono under the SIL Open Font License, in the `licenses` folder.
