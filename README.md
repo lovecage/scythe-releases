@@ -2,7 +2,8 @@
 
 Roblox asset downloader. Paste asset ids or drop a place file, and scythe saves the animations, sounds and images
 with their names. It previews images, plays sounds, and shows animations on a dummy.
-scythe needs a licence key.
+
+scythe needs a licence key. Ask the person who sent you here for one. A key works on one PC at a time.
 
 ## Download
 
@@ -13,6 +14,18 @@ Get the newest version from [Releases](../../releases/latest):
 
 scythe updates itself: a new version downloads in the background and installs the next time you open scythe,
 or straight away from the **[RESTART TO UPDATE]** button at the top.
+
+## Meshes
+
+Meshes save as `.fbx` files, which open in Blender, Maya, 3ds Max and Roblox Studio, with their bones and skin
+weights when they have them. One scythe can't convert saves as Roblox's own `.mesh`.
+
+## Use with AI apps
+
+AI apps such as Claude Code, Claude Desktop, Codex, the ChatGPT desktop app, Gemini CLI and Cursor can use
+scythe: the AI finds the ids itself, from a place file or a list, and scythe saves the files with your licence.
+In scythe, click **[CONNECT AI]** at the top and follow the tab for your app; it fills in where scythe is
+installed. scythe's window doesn't need to be open while the AI works. ChatGPT in a browser can't use it.
 
 ## Windows
 
@@ -38,3 +51,11 @@ reinstalling doesn't ask for it again.
 3. Paste your licence key and press **[ACTIVATE]**.
 
 Animation previews need an Apple Silicon Mac (M1 or later). On an Intel Mac everything else works.
+
+## Open source parts
+
+scythe ships one open-source program for its animation previews, under GPL-3.0-or-later:
+[r-engine](https://github.com/Anime-Vanguards/r-engine).
+Its licences and a `SOURCE.md` naming the exact source of its build are in the `tools` folder next to scythe
+(on a Mac, inside `scythe.app`: right-click it, **Show Package Contents**, `Contents/Resources/licenses`).
+scythe's fonts are Geist Pixel and Geist Mono under the SIL Open Font License, in the `licenses` folder.
